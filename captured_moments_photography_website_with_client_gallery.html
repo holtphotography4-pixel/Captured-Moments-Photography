@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Captured Moments Photography</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #3b302c;
+      background: #fffaf7;
+      line-height: 1.6;
+    }
+    header {
+      min-height: 90vh;
+      background: linear-gradient(rgba(65,45,38,.45), rgba(65,45,38,.45)),
+        url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=80') center/cover;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem;
+    }
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(255,250,247,.94);
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0,0,0,.06);
+    }
+    nav h2 { font-size: 1.2rem; color: #8b5e4a; }
+    nav a {
+      color: #3b302c;
+      text-decoration: none;
+      margin-left: 1rem;
+      font-family: Arial, sans-serif;
+      font-size: .95rem;
+    }
+    header h1 { font-size: clamp(2.5rem, 7vw, 5rem); margin-bottom: .5rem; }
+    header p { font-size: 1.3rem; max-width: 650px; }
+    .btn {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background: #d8a48f;
+      color: white;
+      padding: .9rem 1.4rem;
+      border-radius: 999px;
+      text-decoration: none;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+    section { padding: 4.5rem 1.5rem; max-width: 1100px; margin: auto; }
+    h2.section-title {
+      text-align: center;
+      color: #8b5e4a;
+      font-size: 2.2rem;
+      margin-bottom: 1.5rem;
+    }
+    .intro { text-align: center; max-width: 760px; margin: auto; font-size: 1.1rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .card {
+      background: white;
+      padding: 2rem;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(70,45,35,.08);
+      text-align: center;
+    }
+    .card h3 { color: #8b5e4a; font-size: 1.5rem; margin-bottom: .5rem; }
+    .price { font-size: 2rem; color: #d08b73; font-weight: bold; margin: .5rem 0 1rem; }
+    .card ul { list-style: none; font-family: Arial, sans-serif; }
+    .card li { margin: .5rem 0; }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    .gallery div {
+      min-height: 260px;
+      border-radius: 16px;
+      background: #ead3c8;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #8b5e4a;
+      text-align: center;
+      padding: 1rem;
+      font-family: Arial, sans-serif;
+    }
+    .contact {
+      background: #f3dfd5;
+      border-radius: 24px;
+      padding: 2.5rem;
+      text-align: center;
+    }
+    .contact p { margin: .5rem 0; font-size: 1.05rem; }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: #3b302c;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+    @media (max-width: 700px) {
+      nav { flex-direction: column; gap: .5rem; }
+      nav a { margin: 0 .4rem; font-size: .85rem; }
+      header { padding-top: 6rem; }
+    }
+  
+.client-gallery {
+  padding: 60px 20px;
+  background: #fff7f3;
+  text-align: center;
+}
+
+.client-gallery .section-intro {
+  max-width: 650px;
+  margin: 0 auto 25px;
+}
+
+.gallery-login-box {
+  max-width: 700px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.gallery-card {
+  border: 1px solid #f0d8cf;
+  border-radius: 14px;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 420px;
+  background: #fffdfb;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  margin-top: 10px;
+  background: #2b2b2b;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+.button:hover {
+  opacity: 0.85;
+}
+
+.small-note {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+</style>
+</head>
+<body>
+  <nav>
+    <h2>Captured Moments Photography</h2>
+    <div>
+      <a href="#about">About</a>
+      <a href="#packages">Packages</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Book</a>
+    </div>
+  </nav>
+
+  <header>
+    <h1>Captured Moments Photography</h1>
+    <p>Warm, timeless photography for families, little ones, milestones, and memories you never want to forget.</p>
+    <a class="btn" href="#contact">Book a Session</a>
+  </header>
+
+  <section id="about">
+    <h2 class="section-title">Photography That Feels Personal</h2>
+    <p class="intro">
+      At Captured Moments Photography, every session is made to feel comfortable, fun, and meaningful.
+      Whether you are booking family portraits, seasonal minis, kids photos, or special memories, the goal is simple:
+      beautiful images that feel like you.
+    </p>
+  </section>
+
+  <section id="packages">
+    <h2 class="section-title">Packages</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Mini Session</h3>
+        <div class="price">$85</div>
+        <ul>
+          <li>Short and sweet session</li>
+          <li>Great for kids or seasonal photos</li>
+          <li>Online gallery</li>
+          <li>Edited digital images</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Full Session</h3>
+        <div class="price">$150</div>
+        <ul>
+          <li>Longer session time</li>
+          <li>Perfect for families or milestones</li>
+          <li>Online gallery</li>
+          <li>More variety and poses</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Seasonal Specials</h3>
+        <div class="price">Ask</div>
+        <ul>
+          <li>Mother’s Day</li>
+          <li>Spring and fall photos</li>
+          <li>Holiday minis</li>
+          <li>Limited themed sessions</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2 class="section-title">Gallery</h2>
+    <p class="intro">Add your favorite photos here to show off your style.</p>
+    <div class="gallery">
+      <div>Photo 1<br>Add your image here</div>
+      <div>Photo 2<br>Add your image here</div>
+      <div>Photo 3<br>Add your image here</div>
+      <div>Photo 4<br>Add your image here</div>
+    </div>
+  </section>
+
+  
+<section id="client-gallery" class="client-gallery">
+  <div class="container">
+    <h2>Client Gallery Downloads</h2>
+    <p class="section-intro">
+      Clients can view their gallery and download finished images from their session.
+    </p>
+
+    <div class="gallery-login-box">
+      <h3>Access Your Gallery</h3>
+      <p>Enter the gallery name or click your private gallery link below.</p>
+
+      <div class="gallery-card">
+        <h4>Example Gallery</h4>
+        <p><strong>Client:</strong> Smith Family Session</p>
+        <p><strong>Status:</strong> Ready for download</p>
+        <a class="button" href="CLIENT-GALLERY-LINK-HERE" target="_blank">Open Gallery</a>
+      </div>
+
+      <p class="small-note">
+        Replace <strong>CLIENT-GALLERY-LINK-HERE</strong> with your Google Drive, Dropbox, Pixieset, Pic-Time,
+        or ShootProof gallery link.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+    <div class="contact">
+      <h2 class="section-title">Ready to Book?</h2>
+      <p>Message Captured Moments Photography to reserve your session.</p>
+      <p><strong>Facebook:</strong> Captured Moments Photography</p>
+      <p><strong>Email:</strong> your-email@example.com</p>
+      <p><strong>Location:</strong> Your town / service area</p>
+      <a class="btn" href="mailto:your-email@example.com">Contact Me</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Captured Moments Photography. All rights reserved.
+  </footer>
+</body>
+</html>
